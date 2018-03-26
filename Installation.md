@@ -19,3 +19,9 @@ git remote set-url origin git@bitbucket.org:ayctor/project-name.git
 Configure browsersync url in .env with `MIX_APP_URL`
 
 Then you can `npm run watch` to start building assets
+
+## Requirements
+
+- [ACF](https://www.advancedcustomfields.com/)
+
+- ACF PRO
