@@ -12,6 +12,6 @@ This is a quick starter kit for building WordPress themes.
 
 ## Table of Contents
 
-- Installation
+- [Installation](https://github.com/Ayctor/wp/wiki/Installation)
 
-- Model
+- [Model](https://github.com/Ayctor/wp/wiki/Model)
